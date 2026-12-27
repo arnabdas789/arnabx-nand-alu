@@ -1,4 +1,16 @@
-# arnabx-nand-alu
-### 🔌 4-Bit ALU Carry-Lookahead Adder
+# Nand Alu
 
-[![Live](https://img.shields.io/badge/Live-Launch-00C853?style=for-the-badge)](https://arnabdas789.github.io/arnabx-nand-alu/)
+[![Live Demo](https://shields.io)](https://github.ioarnabx-nand-alu/)
+[![License: MIT](https://shields.io)](LICENSE)
+
+Part of the **31-Pillar ArnabX Open-Source Ecosystem**.
+
+## 🚀 Live Preview
+👉 **[Open Nand Alu Live](https://github.ioarnabx-nand-alu/)**
+
+## 🛠️ Run Locally
+```bash
+git clone https://github.com/arnabdas789/arnabx-nand-alu.git\(
+cd arnabx-nand-alu
+python3 -\)m http.server 8000
+```
