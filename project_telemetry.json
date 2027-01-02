@@ -1,0 +1,12 @@
+{
+  "repo": "arnabx-nand-alu",
+  "owner": "arnabdas789",
+  "pass": 1,
+  "timestamp": "2027-01-02 14:01:58 IST",
+  "files": 10,
+  "lines": 79,
+  "python_ast_nodes": 0,
+  "js_functions": 0,
+  "security_warnings": 0,
+  "merkle_seal": "81384121D83AA0E4"
+}
